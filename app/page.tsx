@@ -49,7 +49,7 @@ export default function LoveLetter() {
               </p>
 
               <p className="text-base md:text-lg">
-                Aunque a veces esté ocupado, comiendo o con las manos sucias, siempre estoy pensando en ti. En cada
+                Aunque a veces esté ocupado, trabajando o estudiando, siempre estoy pensando en ti. En cada
                 momento, en cada detalle, <span className="text-rose-600 font-medium">mi corazón late solo por ti</span>
                 .
               </p>
